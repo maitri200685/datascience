@@ -1,0 +1,7 @@
+.logotext{
+    color: blue;
+} 
+nav{
+    display : flex;
+    align-items :center;
+}
